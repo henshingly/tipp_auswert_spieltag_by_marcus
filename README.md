@@ -10,6 +10,7 @@ und die aktuelle LMO-Version überarbeitet.
 ## Voraussetzungen
 
 - [LMO](https://github.com/henshingly/lmo_php8) **ab Version 4.2.0** mit eingerichtetem und ausgewertetem Tippspiel (Addon `tipp`)
+- PHP 8.2 oder neuer mit den PHP-Erweiterungen des LMO (`mbstring`, `session`, `json`), weitere werden nicht benötigt
 - Die Auswertungsdatei `gesamt.aus` sowie die `*.aus`-Dateien der Ligen müssen vorhanden sein
   (im Tipp-Admin „Tippspiel neu auswerten“). Sie werden nur gelesen, ein Backup ist nicht nötig.
 
