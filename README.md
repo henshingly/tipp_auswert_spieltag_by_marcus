@@ -1,5 +1,9 @@
 # Tipp-Auswertung: beste Spieltage (by Marcus)
 
+[![GitHub release](https://img.shields.io/github/release/henshingly/tipp_auswert_spieltag_by_marcus?include_prereleases=&sort=semver&color=blue)](https://github.com/henshingly/tipp_auswert_spieltag_by_marcus/releases/)
+[![download-badge](https://img.shields.io/github/downloads/henshingly/tipp_auswert_spieltag_by_marcus/total.svg?style=flat-square "Download status")](https://github.com/henshingly/tipp_auswert_spieltag_by_marcus/releases/latest "Download status")
+[![Donate](https://img.shields.io/badge/-Buy%20me%20a%20coffee-brown.svg)](https://paypal.me/LMOforum)
+
 Individuelle Auswertung der LMO-Tippspielligen **„Beste Spieltage“**: Jeder Tipper wird nur nach seinen
 X besten Tippspieltagen gewertet (X wird im Formular eingegeben). So fallen einzelne schwache Spieltage
 oder verpasste Spieltage weniger ins Gewicht.
