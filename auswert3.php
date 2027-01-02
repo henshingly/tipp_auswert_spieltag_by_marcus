@@ -196,7 +196,7 @@ function maxtipptag($datei)
         }  // for Auswertungsdatei
     } else {
         // Wenn Auswertdatei nicht vorhanden -> Meldung ausgeben
-        $max = '<acronym title="Benötigte Auswertdatei nicht gefunden - Tippspielliga neu auswerten">Fehler';
+        $max = '<abbr title="Benötigte Auswertdatei nicht gefunden - Tippspielliga neu auswerten">Fehler';
     }
     return $max;
 }  // end-function maxtipptag
@@ -351,7 +351,7 @@ input {
   font-size: 10pt;
 }
 
-acronym {
+abbr {
   cursor:help;
   border-bottom:1px dotted;
 }
@@ -419,7 +419,7 @@ if (empty($_POST['iswas'])) {
         // den im Moment max. Tippspieltag der jeweiligen Tippspielliga ermitteln
         $maxtt = maxtipptag($dateiname);
 
-        $htmlbody .= '>&nbsp;'.dateiinfo($dateiname)/* Funktionsaufruf um Ligeninfo zu ermittlen und auszugeben*/.' </td><td>&nbsp;&nbsp;(<acronym title="max. Tippspieltag">'. $maxtt .'</acronym>)
+        $htmlbody .= '>&nbsp;'.dateiinfo($dateiname)/* Funktionsaufruf um Ligeninfo zu ermittlen und auszugeben*/.' </td><td>&nbsp;&nbsp;(<abbr title="max. Tippspieltag">'. $maxtt .'</abbr>)
   <input type="hidden" name="maxtipptag'.$i.'" value='.$maxtt.' /></td></tr>
   ';
     }  // end-for
@@ -761,31 +761,31 @@ if (empty($_POST['iswas'])) {
 
     //gesamten getippter spiele ausgeben?
     if ($show_sp_ges == 1) {
-        $htmlbody .= '<th class="auswert"><acronym title="Anzahl Spiele getippt"><u>'.$var_spiele.'</u></acronym></th>';
+        $htmlbody .= '<th class="auswert"><abbr title="Anzahl Spiele getippt"><u>'.$var_spiele.'</u></abbr></th>';
     }
 
     //werden jokerpunkte zugelassen? wenn ja, spalte einblenden   ja oder nein?
     if (($show_joker == 1) and ($joker == 1)) {
-        $htmlbody .= '<th class="auswert"><acronym title="durch Joker dazugewonnene Punkte"><u>'.$var_joker.'</u></acronym></th>';
+        $htmlbody .= '<th class="auswert"><abbr title="durch Joker dazugewonnene Punkte"><u>'.$var_joker.'</u></abbr></th>';
     }
 
     //quote richtiger spieler ausgeben ja oder nein?
     if ($show_sp_proz == 1) {
         if ($tippmodus == 0) { // tendenz
-            $htmlbody .= '<th class="auswert"><acronym title="Prozent Spieltipp richtig%"><u>'.$var_prozrichtig.'</u></acronym></th>';
+            $htmlbody .= '<th class="auswert"><abbr title="Prozent Spieltipp richtig%"><u>'.$var_prozrichtig.'</u></abbr></th>';
         } elseif ($tippmodus == 1) { // ergebnis
-            $htmlbody .= '<th class="auswert"><acronym title="Punkte pro Spiel"><u>'.$var_prozrichtig.'</u></acronym></th>';
+            $htmlbody .= '<th class="auswert"><abbr title="Punkte pro Spiel"><u>'.$var_prozrichtig.'</u></abbr></th>';
         }
     }
 
     //anzahl tipps ausgeben ja oder nein?
     if ($show_punkte == 1) {
-        $htmlbody .= '<th class="auswert"><acronym title="Anzahl Tipps richtig"><u>'.$var_tippsrichtig.'</u></acronym></th>';
+        $htmlbody .= '<th class="auswert"><abbr title="Anzahl Tipps richtig"><u>'.$var_tippsrichtig.'</u></abbr></th>';
     }
 
     //team ausgeben ja oder nein?
     if (($show_team == 1) and ($team == 1)) {
-        $htmlbody .= '<th class="auswert"><acronym title="Teamzugehörigkeit"><u>'.$var_team.'</u></acronym></th>';
+        $htmlbody .= '<th class="auswert"><abbr title="Teamzugehörigkeit"><u>'.$var_team.'</u></abbr></th>';
     }
 
     $htmlbody .= '</tr>
